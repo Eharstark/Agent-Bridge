@@ -1,0 +1,15 @@
+{
+  "name": "AGENTBRIDGE Research Agent",
+  "description": "An independent research agent that finds and organizes information.",
+  "version": "1.0.0",
+  "capabilities": [
+    {
+      "name": "research",
+      "description": "Researches information on requested topics."
+    },
+    {
+      "name": "search",
+      "description": "Searches for relevant information."
+    }
+  ]
+}

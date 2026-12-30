@@ -1,0 +1,15 @@
+{
+  "name": "AGENTBRIDGE Summarization Agent",
+  "description": "An independent agent that summarizes and simplifies information.",
+  "version": "1.0.0",
+  "capabilities": [
+    {
+      "name": "summarize",
+      "description": "Summarizes long text into concise content."
+    },
+    {
+      "name": "research",
+      "description": "Processes research material."
+    }
+  ]
+}
